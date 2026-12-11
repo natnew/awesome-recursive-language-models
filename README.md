@@ -157,6 +157,7 @@ See STOP in the core papers for recursively self-improving code-generation scaff
 - [alexzhang13/rlm](https://github.com/alexzhang13/rlm) - Official RLM inference library with REPL and sandbox environments for recursive language-model calls. (2026)
 - [alexzhang13/rlm-minimal](https://github.com/alexzhang13/rlm-minimal) - Minimal reference implementation of RLMs with REPL environments for experimentation. (2026)
 - [lambda-calculus-LLM/lambda-RLM](https://github.com/lambda-calculus-LLM/lambda-RLM) - Official implementation of λ-RLM for typed recursive language-model inference. (2026)
+- [Shadow-Weave/PMM](https://github.com/Shadow-Weave/PMM) - Adapts the RLM approach to long-video understanding by running Python across turns in a persistent REPL and using earlier search results to guide submodel calls on selected clips. (2026)
 - [Jasmine0201/GASim](https://github.com/Jasmine0201/GASim) - Official implementation of GASim for graph-accelerated hybrid social simulation. (2026)
 
 ## Contributing
